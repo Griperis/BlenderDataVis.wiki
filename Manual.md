@@ -1,5 +1,5 @@
 # How to use the addon?
-Based on user experience survey, the addon is quite easy to use. Even beginner users found it quite intuitive. But there are a lot of settings and customizing the charts fully can be demanding or intimidating.
+Based on user experience survey, the addon is quite easy to use. Even beginner users found it quite intuitive. But there are a lot of settings and customization features for the charts so it can be demanding or intimidating.
 
 ## Preferences
 ### Python dependencies
